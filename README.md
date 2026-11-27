@@ -35,13 +35,13 @@ It uses a simple SQLite database to store the paths of your applications, so you
 ## 🛠️ Usage
 - Use the **Directory.exe** program to add `.exe` or `.bat` file paths into the database.  
 - The **AppsService.exe** will automatically detect and run them at system startup.  
-⚠️ Note: Currently, the service only starts console programs.
+ Note: Currently, the service only starts console programs.
 
 ---
 
-## 📄 License
+## License
 This project is open-source and licensed under the [MIT License](LICENSE).
 
 ---
-## 📘 Documentation
+## Documentation
 For more details and updates, please check the [Releases](../../releases) page or see the source code.  
