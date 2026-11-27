@@ -1,11 +1,11 @@
-# 🚀 Apps Service
+#  Apps Service
 
 It is a Service Runner , Service Runner is a Windows service that automatically runs your console applications (`.exe` and `.bat` files) at Windows startup.  
 It uses a simple SQLite database to store the paths of your applications, so you don’t need to configure each one as a separate service.
 
 ---
 
-## ✨ Features
+##  Features
 - Run multiple `.exe` and `.bat` files automatically at startup
 - Uses SQLite for simple path storage
 - One service to rule them all – no need to create multiple Windows services
@@ -13,7 +13,7 @@ It uses a simple SQLite database to store the paths of your applications, so you
 
 ---
 
-## 📥 Installation
+##  Installation
 1. Download the latest release from the [Releases](../../releases) page.
 2. Extract the file from the `.zip` archive.
 3. First run the **Directory.exe** and Enter the number of apps you want to add (enter 0 if you want to add a single application) <img width="353" height="34" alt="image" src="https://github.com/user-attachments/assets/ba066119-3338-4243-a5a5-a64ad8ee9df5" />
@@ -22,7 +22,7 @@ It uses a simple SQLite database to store the paths of your applications, so you
 6. Run the following command: `sc create ServiceRunner binPath= "YOUR SERVICE LOCATION\AppsService.exe" start= auto`.
 7. Then, start the service with: `sc start ServiceRunner`.
 
-## ⚠️ Warning:
+## Warning:
 **If your program is located in a user account directory, you must follow the instructions below.** 
 1. Press `Windows + R`
 2. Enter `services.msc` and press Enter
